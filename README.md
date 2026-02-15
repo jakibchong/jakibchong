@@ -1,16 +1,33 @@
-## Hi there 👋
+# Jake Chong — Flutter Mobile Developer
 
-<!--
-**jakibchong/jakibchong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Flutter developer focused on building scalable cross-platform mobile applications.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Pet Tracker Flutter App
+Cross-platform mobile app built using Flutter demonstrating scalable architecture and real-world mobile app structure.
+
+Features:
+- Pet profile management system
+- Modular architecture
+- Cross-platform support (Android & iOS)
+- Flutter and Dart implementation
+
+Repository:
+https://github.com/jakebchong/pet-tracker-flutter
+
+## Skills
+
+- Flutter
+- Dart
+- Mobile app architecture
+- UI development
+- Application design and structure
+
+## Status
+
+Actively developing mobile applications and expanding Flutter expertise.
+
+## Contact
+
+Available for remote Flutter developer roles and freelance work.
